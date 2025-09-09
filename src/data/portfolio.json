@@ -1,0 +1,259 @@
+{
+  "hero": {
+    "name": "Omambia Dauglous",
+    "title": "Chief Technology Officer & Sr. Software Engineer",
+    "subtitle": "Web3 & Blockchain Expert | FinTech Innovator",
+    "description": "A seasoned Web3 software engineer with 8+ years of experience in FinTech and Blockchain development. Currently steering the FinTech space at PEXI LABs as CTO, with expertise in Web3, DeFi, AI integrations, and Full-stack development.",
+    "location": "Nairobi County, Kenya",
+    "contact": "+254748885672",
+    "email": "omambaiadauglous@gmail.com"
+  },
+  "about": {
+    "summary": "Passionate about emerging Technologies like AI and Machine Learning, web3 and Blockchain & Cryptocurrency markets. I have honed my skills as a full-stack Web3 & Blockchain developer using Node.js, TypeScript, Solidity, Rust and many more. I have a proven track record in developing and managing innovative solutions like presale pages, Radar Trades, contributing to open source. As a lifelong learner, I mentor peers and continuously explore new technologies and trends.",
+    "highlights": [
+      "8+ years in FinTech and Web3 development",
+      "Expert in Web3, DeFi, and AI integrations",
+      "Full-stack developer with blockchain expertise",
+      "Proven track record in innovative solutions",
+      "Active mentor and technology explorer"
+    ]
+  },
+  "skills": [
+    { "name": "Node.js", "years": 3, "level": 90 },
+    { "name": "Python", "years": 4, "level": 95 },
+    { "name": "TypeScript", "years": 4, "level": 92 },
+    { "name": "React", "years": 3, "level": 88 },
+    { "name": "Vue.js", "years": 2, "level": 85 },
+    { "name": "Solidity", "years": 3, "level": 90 },
+    { "name": "Rust", "years": 3, "level": 85 },
+    { "name": "Web3", "years": 3, "level": 93 },
+    { "name": "Ethereum", "years": 3, "level": 90 },
+    { "name": "Django", "years": 4, "level": 92 },
+    { "name": "Cloud Infrastructure", "years": 3, "level": 87 },
+    { "name": "Automation", "years": 4, "level": 89 }
+  ],
+  "experience": [
+    {
+      "title": "Chief Technology Officer",
+      "company": "PEXI LABS",
+      "location": "Kenya",
+      "period": "January 2025 – Present",
+      "type": "current",
+      "responsibilities": [
+        "Designed and implemented Web3 architecture, integrating backend, smart contracts, and frontend",
+        "Recruited, mentored, and managed the engineering team",
+        "Oversaw development phases, timelines, and resource allocation",
+        "Leading the development of a PCI DSS-compliant payment gateway",
+        "Focused on security, scalability, and seamless digital transactions"
+      ]
+    },
+    {
+      "title": "Managing Director",
+      "company": "NGENI LABS",
+      "location": "Kenya",
+      "period": "January 2023 – Present",
+      "type": "current",
+      "responsibilities": [
+        "Leading NGENI LABS with a strategic vision to create cutting-edge software solutions",
+        "Overseeing all Web3 engineering operations and offering general guidance and leadership"
+      ]
+    },
+    {
+      "title": "Sr. Software Engineer, CTO",
+      "company": "NGENI IO",
+      "location": "Kenya",
+      "period": "August 2021 – 1 year 8 months",
+      "type": "past",
+      "responsibilities": [
+        "Forked Enzyme Finance to create Radar Protocol, a platform for on-chain asset management",
+        "Developed and managed Radar Trade, providing real-time data on tokens within Ethereum and Binance Smart Chain networks",
+        "Implemented secure wallet integration and smart contract communication for user-friendly asset management",
+        "Ideated, developed, & streamlined development process of the internal products"
+      ]
+    },
+    {
+      "title": "CTO & Sr. Full Stack Web3 Engineer",
+      "company": "PAiT LAB Limited",
+      "location": "Hong Kong",
+      "period": "June 2024 – Present",
+      "type": "current",
+      "responsibilities": [
+        "Develop and implement web3 architecture design for the whole company",
+        "Oversee development phases, timelines, and resource allocation",
+        "Recruit, mentor, and manage the engineering team",
+        "Build, test, and deploy Rust-based programs (solana smart contracts)",
+        "Ensure seamless connection between backend, smart contracts, and frontend"
+      ]
+    },
+    {
+      "title": "Sr. Full Stack Web3 Engineer",
+      "company": "Excite-Data",
+      "location": "South Africa",
+      "period": "August 2024 – 3 Months",
+      "type": "past",
+      "responsibilities": [
+        "Building, testing, and managing applications, focusing on delivering reliable software solutions",
+        "Front-end architecture and development with next.js"
+      ]
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "Encomm Solution",
+      "location": "Kenya",
+      "period": "January 2019 – August 2021",
+      "type": "past",
+      "responsibilities": [
+        "Developed Fare, a cashless payment system with blockchain integration and secure data encryption",
+        "Created Wakilishwa, a job posting platform for advocates with integrated escrow payment and mobile money services",
+        "Managed & developed micro-service architecture using Kubernetes, ansible, terraforms, docker, git and github",
+        "Developed APIs and front-end applications using Express, Node.js, TypeScript, and Vue.js"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "PEXI LABS - Payment Gateway",
+      "description": "A payment gateway that helps PEXI LABs to collect investment in the crypto solana space. It is fully functional in the solana blockchain.",
+      "image": "/images/projects/pexipay.png",
+      "technologies": [
+        "Solana",
+        "Web3",
+        "Smart Contracts",
+        "React",
+        "Node.js",
+        "TypeScript",
+        "Django",
+        "Django Rest Framework",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes"
+      ],
+      "category": "blockchain",
+      "featured": true,
+      "link": "https://pexipay.com"
+    },
+
+    {
+      "title": "pupswap",
+      "description": "PupSwap's hybrid consensus DEX, which is a fork of Uniswap V2( working on Uniswap V3). Trade tokens with low fees on Cypherium blockchain.",
+      "image": "/images/projects/pupswap.png",
+      "technologies": [
+        "Cypherium",
+        "ethereum",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Tailwind CSS",
+        "Shadcn UI",
+        "Uniswap V2",
+        "Uniswap V3 (working on)"
+      ],
+      "category": "defi",
+      "featured": true,
+      "link": "https://pupswap.org"
+    },
+    {
+      "title": "Chama Connect",
+      "description": "Chama Connect is a platform that allows you to connect with other chama members and manage your chama transactions.",
+      "image": "/images/projects/chamaconnect.png",
+      "technologies": [
+        "Cypherium",
+        "Web3",
+        "Smart Contracts",
+        "React",
+        "Node.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Shadcn UI",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes"
+      ],
+      "category": "blockchain",
+      "featured": true,
+      "link": "https://chamaconnect.co.ke/"
+    },
+    {
+      "title": "49ers club",
+      "description": "A next generation traders platform for crypto traders. It is fully functional in the crypto space.",
+      "image": "/images/projects/49ers.png",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Tailwind CSS",
+        "Shadcn UI",
+        "PostgreSQL",
+        "Docker",
+        "Rust",
+        "ethers.js",
+        "Web3",
+        "Ethereum",
+        "Bybit",
+        "Binances"
+      ],
+      "category": "trading",
+      "featured": true,
+      "link": "https://49ers.club/"
+    },
+    {
+      "title": "Pait Private Round",
+      "description": "A private round website that helps PAit Labs Limited organization to collect investment in the crypto solana space. It is fully functional in the solana blockchain.",
+      "image": "/images/projects/pait.png",
+      "technologies": ["Solana", "Web3", "Smart Contracts", "React"],
+      "category": "blockchain",
+      "featured": true,
+      "link": "https://private-round-lyart.vercel.app"
+    },
+    {
+      "title": "Bybit-rs",
+      "description": "Open source Forked and created a library from existing python library pybit that interacts with Bybit API in rust. Code refactoring, debugging and implementing best practices.",
+      "image": "/images/projects/bybit-rs.svg",
+      "technologies": ["Rust", "API", "Trading", "Library"],
+      "category": "trading",
+      "featured": true,
+      "link": "https://github.com/domambia/bybit_rs"
+    },
+    {
+      "title": "Wakilishwa",
+      "description": "Lawyer based escrow application to handle payments for lawyers and also enable advocates to bid and get paid for a job such as hearing, and summoning.",
+      "image": "/images/projects/wakilishwa.svg",
+      "technologies": ["Node.js", "TypeScript", "Escrow", "Mobile Money"],
+      "category": "fintech",
+      "featured": true,
+      "link": "https://wakilishwa.com"
+    },
+    {
+      "title": "cphp.io",
+      "description": "This involved creating a meme coin site to allow early investors or holders of the token be able to buy on Ethereum and Cypherium Blockchain. The site was created fully with ReactJs's Nextjs framework",
+      "image": "/images/projects/cphp.png",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Tailwind CSS",
+        "ethers.js",
+        "Web3",
+        "Ethereum",
+        "Cypherium"
+      ],
+      "category": "blockchain",
+      "featured": true,
+      "link": "https://cphp.io"
+    }
+  ],
+  "education": {
+    "degree": "Bachelor of Science in Software Engineering",
+    "institution": "Multimedia University of Kenya",
+    "period": "September 2014 - November 2020",
+    "certifications": ["BSc. Software Engineering (2018)"]
+  },
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/omambia-dauglous-617102145/",
+    "github": "https://github.com/domambia",
+    "twitter": "https://x.com/kafomambia",
+    "email": "omambaiadauglous@gmail.com"
+  }
+}
